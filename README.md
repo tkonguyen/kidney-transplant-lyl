@@ -111,6 +111,11 @@ package in R.
 - Table identifier: `37360ned`
 - Study period: 2000–2025
 
+The population life table was prepared separately before
+the main analysis and saved as `cbs_lifetable.csv`.
+The extraction and preprocessing steps are not included
+in `analysis.R`.
+
 The prepared life table contains four variables:
 
 | Variable | Description |
