@@ -53,3 +53,67 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+
+# ============================================================
+# Statistical Consulting - Kidney Transplantation Project
+# Leiden University
+# ============================================================
+
+# Confidential research data
+*.sav
+*.zsav
+*.dta
+*.sas7bdat
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# R data and fitted models
+*.rds
+*.RDS
+*.RData
+*.rda
+.Rhistory
+.RData
+.Ruserdata
+
+# Data directories
+data/
+raw_data/
+processed_data/
+input/
+
+# Generated analysis outputs
+output/
+outputs/
+results/
+figures/
+tables/
+models/
+
+# Generated documents and figures
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+
+# Local configuration and credentials
+.Renviron
+.env
+.Rproj.user/
+*.Rproj
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+
+
