@@ -76,7 +76,6 @@ library(relsurv)
 library(ggplot2)
 library(tidyr)
 library(stringr)
-library(cbsodataR)
 ```
 
 The script also uses `scales` and optionally `rstudioapi`
